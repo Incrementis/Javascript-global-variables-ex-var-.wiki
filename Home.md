@@ -22,8 +22,15 @@ Starting "**index.html**" in a web browser should show a content as seen below.
 
 ![ERROR: No image found!](https://github.com/Incrementis/Javascript-global-variables-ex-var-/blob/master/wiki_images/Figure1.jpg)
 
+Short Explanation:
+
+* Item "_Global_" is the output of a global variable which was declared without keyword _**var**_ 
+
+* Item "_Overwrite JSON_" overwrites the JSON object and shows the result with the "_BREAK_" button
+
+* Item "_Local as Global_" shows the result of a globally declared variable within a functon
 
 
+The colored areas are just for a better readability in the wiki and are not part of the content.
+To use the project just download the files and execute "**index.html**". Note that all files should be placed in the same folder so that the functionality of the code is guaranteed.
 
-
-STILL IN WORK!
