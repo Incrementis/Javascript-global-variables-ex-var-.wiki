@@ -4,6 +4,24 @@ In Javascript it is possible to declare global variables without the keyword _**
 
 A declaration could look like as following:
 
+```javascript
+
+//Instead "var number = 10;"
+number = 10;
+
+```
+
+Interestingly global objects like _**JSON**_ can be overwritten. It is recommended not to overwrite, because these kind of objects often provide better performance than an own implementation.
+
+A pitfall of global variables in Javascript is that they can be declared unintentionally. For example a variable declared without keyword _**var**_ within a function turns automatically into a global variable.
+
+
+## Content
+
+Starting "**index.html**" in a web browser should show a content as seen below. 
+
+![ERROR: No image found!](https://github.com/Incrementis/Javascript-global-variables-ex-var-/blob/master/wiki_images/Figure1.jpg)
+
 
 
 
