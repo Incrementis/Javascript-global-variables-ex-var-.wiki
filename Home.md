@@ -28,7 +28,7 @@ Short Explanation:
 
 * Item "_Overwrite JSON_" overwrites the JSON object and shows the result with the "_BREAK_" button
 
-* Item "_Local as Global_" shows the result of a globally declared variable within a functon
+* Item "_Local as Global_" shows the result of a globally declared variable within a function
 
 
 The colored areas are just for a better readability in the wiki and are not part of the content.
