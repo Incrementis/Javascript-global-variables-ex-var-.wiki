@@ -1,5 +1,9 @@
 # Welcome to the Javascript-global-variables-ex-var- wiki!
 
+<sub>This repository is part of a larger <a href="https://github.com/Incrementis/Repository-INDEX-/wiki/Effective-Javascript">project!</a></sub>
+
+***
+
 In Javascript it is possible to declare global variables without the keyword _**var**_. It is pointed out that global variables should be used with caution, due to unexpected behaviour it can cause.
 
 A declaration could look like as following:
